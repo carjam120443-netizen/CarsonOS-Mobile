@@ -40,7 +40,30 @@ AI may help research, draft documentation, generate code, and review changes. Hu
 ### Hardware honesty
 Device compatibility must be backed by a named target, relevant source/configuration, and real test results.
 
-## 5. Project stages
+## 5. Product direction
+
+The selected direction is a balanced combination of familiar Android, privacy-first design, and advanced customization.
+
+- **Familiar Android foundation:** retain recognizable Android behavior and broad app compatibility.
+- **Privacy and security:** make privacy controls understandable and default to minimizing unnecessary data collection.
+- **Customization and capability:** provide useful personalization, system tools, and carefully scoped AI features.
+
+These priorities should reinforce one another. Customization must not silently weaken security, and privacy protections should not make ordinary phone use unnecessarily difficult.
+
+### Product design principle
+
+CarsonOS-Mobile should feel familiar enough that an Android user can navigate it naturally, while offering meaningful improvements that are clearly documented and controllable.
+
+### Feature evaluation
+
+A proposed feature should be evaluated for:
+1. User value and accessibility.
+2. Privacy impact and data handling.
+3. Security implications and permission boundaries.
+4. Performance, battery, and memory impact.
+5. Maintenance cost and compatibility with upstream AOSP.
+
+## 6. Project stages
 
 1. **Foundation:** charter, architecture, contribution rules, and decision log.
 2. **Product definition:** interface direction, feature requirements, privacy/security requirements, and release goals.
@@ -51,7 +74,7 @@ Device compatibility must be backed by a named target, relevant source/configura
 
 Stages may be revisited as evidence changes.
 
-## 6. Decisions still open
+## 7. Decisions still open
 
 - Initial AOSP release/branch.
 - First supported device.
@@ -61,6 +84,6 @@ Stages may be revisited as evidence changes.
 - Update, signing, and release strategy.
 - Project license.
 
-## 9. Definition of progress
+## 8. Definition of progress
 
 A task is not complete merely because code was generated. Completion should include the relevant review, validation, documentation, and test evidence.

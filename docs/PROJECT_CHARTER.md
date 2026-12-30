@@ -61,6 +61,6 @@ Stages may be revisited as evidence changes.
 - Update, signing, and release strategy.
 - Project license.
 
-## 7. Definition of progress
+## 9. Definition of progress
 
 A task is not complete merely because code was generated. Completion should include the relevant review, validation, documentation, and test evidence.

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131d">
+  <title>CarsonUI Prototype</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="device" id="device">
+    <div class="status"><span id="clock">9:41</span><span>●  Wi-Fi  ▰</span></div>
+    <header class="topbar">
+      <span class="wordmark">CarsonOS<span> Mobile</span></span>
+      <button class="icon-button" id="quickOpen" aria-label="Open quick settings">☷</button>
+    </header>
+
+    <section class="home" id="home">
+      <div class="date" id="dateLine">Monday, December 29</div>
+      <div class="clock-widget" id="bigClock">9:41</div>
+      <div class="weather">CarsonUI <span>•</span> Power-user edition</div>
+      <div class="app-grid">
+        <button class="app" data-page="settings"><span class="app-icon settings-icon">⚙</span><span>Settings</span></button>
+        <button class="app" data-page="customize"><span class="app-icon palette-icon">◈</span><span>Personalize</span></button>
+        <button class="app" data-page="tools"><span class="app-icon tools-icon">⌘</span><span>Power Tools</span></button>
+        <button class="app" data-page="about"><span class="app-icon about-icon">C</span><span>About</span></button>
+      </div>
+      <div class="dock">
+        <button aria-label="Settings" data-page="settings">⚙</button>
+        <button aria-label="Personalize" data-page="customize">◈</button>
+        <button aria-label="Power tools" data-page="tools">⌘</button>
+        <button aria-label="About" data-page="about">C</button>
+      </div>
+    </section>
+
+    <section class="panel hidden" id="page">
+      <div class="panel-heading"><button class="back" id="backHome">‹</button><div><small>CARSONOS MOBILE</small><h1 id="pageTitle">Settings</h1></div></div>
+      <div id="pageContent"></div>
+    </section>
+
+    <section class="quick hidden" id="quickPanel">
+      <div class="quick-head"><div><small>QUICK SETTINGS</small><h2 id="quickTime">9:41</h2></div><button class="icon-button" id="quickClose">✕</button></div>
+      <div class="toggles">
+        <button class="toggle active" data-toggle="Wi-Fi"><b>◉</b><span>Wi-Fi</span></button>
+        <button class="toggle active" data-toggle="Bluetooth"><b>ᛒ</b><span>Bluetooth</span></button>
+        <button class="toggle" data-toggle="Airplane mode"><b>✈</b><span>Airplane</span></button>
+        <button class="toggle active" data-toggle="Dark mode"><b>◐</b><span>Dark mode</span></button>
+        <button class="toggle" data-toggle="Battery saver"><b>ϟ</b><span>Battery saver</span></button>
+        <button class="toggle" data-toggle="Do not disturb"><b>⊖</b><span>Do not disturb</span></button>
+      </div>
+      <div class="brightness"><label for="brightness">Brightness</label><input id="brightness" type="range" min="25" max="100" value="82"></div>
+      <p class="hint">Tap a tile to toggle it. These are prototype controls, not device radios.</p>
+    </section>
+
+    <div class="toast hidden" id="toast" role="status"></div>
+    <div class="gesture"></div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
